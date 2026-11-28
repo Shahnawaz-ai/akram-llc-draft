@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta name="description" content="Akram LLC helps entrepreneurs in Pakistan register a US LLC, obtain an EIN and set up a US business bank account — handled online from Larkana." />
+    <meta name="description" content="Akram LLC helps entrepreneurs in Pakistan register a US LLC, obtain an EIN and set up a US business bank account and Amazon seller account — handled online from Larkana." />
     <link rel="icon" href="data:," />
     <title>Akram LLC — US LLC Formation for Pakistani Entrepreneurs</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,15 +12,16 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --navy: #0f2a4a;
-        --navy-deep: #0a1f38;
-        --navy-soft: #16355c;
-        --gold: #c9a227;
-        --gold-dark: #a9871f;
+        --navy: #0d2b23;
+        --navy-deep: #08211b;
+        --navy-soft: #143d31;
+        --gold: #c9a24b;
+        --gold-dark: #a9853a;
+        --gold-soft: #f6efdb;
         --ink: #1c2733;
         --muted: #55636f;
         --line: #dde3e9;
-        --grey-bg: #f4f6f8;
+        --grey-bg: #f5f1e8;
         --white: #ffffff;
         --radius: 10px;
       }
@@ -66,9 +67,9 @@
         display: inline-flex; align-items: center; justify-content: center; gap: 9px;
         font-weight: 600; font-size: 0.98rem; text-decoration: none;
         padding: 13px 24px; min-height: 48px; border-radius: 6px;
-        border: 1px solid transparent; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease;
+        border: 1px solid transparent; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
       }
-      .btn-gold { background: var(--gold); color: #14273f; }
+      .btn-gold { background: var(--gold); color: #132219; }
       .btn-gold:hover { background: var(--gold-dark); color: #ffffff; }
       .btn-outline-light { background: transparent; color: #ffffff; border-color: rgba(255,255,255,0.55); }
       .btn-outline-light:hover { border-color: var(--gold); color: var(--gold); }
@@ -80,10 +81,10 @@
       .menu-toggle svg { display: block; }
 
       /* ---------- Hero ---------- */
-      .hero { background: var(--navy); color: #eef2f6; }
+      .hero { background: var(--navy); color: #f0f3ee; }
       .hero-inner {
         display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px;
-        padding: 84px 0 88px; align-items: center;
+        padding: 88px 0 92px; align-items: center;
       }
       .draft-badge {
         display: inline-flex; align-items: center; gap: 8px;
@@ -92,10 +93,13 @@
         padding: 6px 14px; border-radius: 999px; margin-bottom: 26px;
       }
       .draft-badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
-      .hero h1 { color: #ffffff; font-size: clamp(2.3rem, 4.6vw, 3.4rem); font-weight: 600; margin-bottom: 20px; }
+      .hero h1 { color: #ffffff; font-size: clamp(2.3rem, 4.6vw, 3.5rem); font-weight: 600; margin-bottom: 20px; }
       .hero h1 em { font-style: italic; color: var(--gold); }
-      .hero-sub { font-size: 1.13rem; color: #c9d4e0; max-width: 34rem; margin-bottom: 34px; }
-      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+      .hero-sub { font-size: 1.13rem; color: #d3ddd6; max-width: 34rem; margin-bottom: 28px; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 30px; }
+      .hero-trust { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 26px; }
+      .hero-trust li { display: flex; align-items: center; gap: 9px; font-size: 0.93rem; color: #dce6db; }
+      .hero-trust li svg { flex: none; }
       .hero-panel {
         border: 1px solid rgba(255,255,255,0.22);
         background: var(--navy-soft);
@@ -106,56 +110,98 @@
         color: #ffffff; font-size: 1.15rem; font-family: "Inter", sans-serif; font-weight: 600;
         letter-spacing: 0.02em; margin-bottom: 6px;
       }
-      .hero-panel p.panel-note { color: #b9c7d6; font-size: 0.92rem; margin-bottom: 18px; }
+      .hero-panel p.panel-note { color: #c3d2c7; font-size: 0.92rem; margin-bottom: 18px; }
       .hero-panel ul { list-style: none; margin: 0; padding: 0; }
       .hero-panel li {
         display: flex; gap: 12px; align-items: flex-start;
         padding: 13px 0; border-top: 1px solid rgba(255,255,255,0.14);
-        font-size: 0.98rem; color: #eef2f6;
+        font-size: 0.98rem; color: #f0f3ee;
       }
       .hero-panel li:first-of-type { border-top: none; }
       .hero-panel li svg { flex: none; margin-top: 3px; }
       .hero-panel li strong { font-weight: 600; color: #ffffff; }
-      .hero-panel li span { color: #b9c7d6; display: block; font-size: 0.9rem; }
+      .hero-panel li span { color: #c3d2c7; display: block; font-size: 0.9rem; }
+      .hero-panel .panel-cta { display: inline-flex; margin-top: 18px; font-weight: 600; font-size: 0.95rem; color: var(--gold); text-decoration: none; }
+      .hero-panel .panel-cta:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      /* ---------- Trust strip ---------- */
+      .trust-strip { background: var(--navy-deep); border-top: 1px solid rgba(255,255,255,0.12); }
+      .trust-strip-inner {
+        display: flex; flex-wrap: wrap; gap: 10px 0; align-items: stretch;
+        padding: 0;
+      }
+      .trust-item {
+        flex: 1 1 180px; display: flex; align-items: center; justify-content: center; gap: 10px;
+        padding: 18px 16px; color: #dce6db; font-size: 0.92rem; font-weight: 500; text-align: center;
+      }
+      .trust-item + .trust-item { border-left: 1px solid rgba(255,255,255,0.12); }
+      .trust-item svg { flex: none; }
 
       /* ---------- Sections ---------- */
-      section { padding: 84px 0; }
+      section { padding: 88px 0; }
       .section-grey { background: var(--grey-bg); }
-      .section-head { max-width: 640px; margin-bottom: 48px; }
+      .section-head { max-width: 660px; margin-bottom: 52px; }
       .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
       .section-label {
         font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
         color: var(--gold-dark); margin-bottom: 12px;
       }
-      .section-head h2 { font-size: clamp(1.8rem, 3.4vw, 2.4rem); font-weight: 600; margin-bottom: 14px; }
+      .section-head h2 { font-size: clamp(1.8rem, 3.4vw, 2.45rem); font-weight: 600; margin-bottom: 14px; }
       .section-head p { color: var(--muted); font-size: 1.05rem; }
       .gold-rule { width: 56px; height: 3px; background: var(--gold); border: none; margin: 0 0 22px; }
       .section-head.center .gold-rule { margin-left: auto; margin-right: auto; }
 
-      /* Services */
-      .services-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; }
-      .service-card {
-        grid-column: span 2;
-        background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
-        padding: 30px 26px 28px;
+      /* ---------- Detailed services ---------- */
+      .service-detail {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+        padding: 44px 0; border-top: 1px solid var(--line); align-items: start;
       }
-      .service-card:nth-child(4) { grid-column: 2 / span 2; }
-      .service-card:nth-child(5) { grid-column: 4 / span 2; }
-      .service-icon {
-        width: 52px; height: 52px; border-radius: 8px;
+      .service-detail:first-of-type { border-top: none; padding-top: 8px; }
+      .service-detail:nth-child(even) .detail-text { order: 2; }
+      .service-detail:nth-child(even) .detail-side { order: 1; }
+      .detail-icon {
+        width: 56px; height: 56px; border-radius: 8px;
         background: var(--navy); display: flex; align-items: center; justify-content: center;
         margin-bottom: 20px;
       }
-      .service-card h3 { font-size: 1.22rem; font-weight: 600; margin-bottom: 10px; }
-      .service-card p { color: var(--muted); font-size: 0.97rem; }
-      .service-card .states { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 7px; }
-      .service-card .states span {
-        font-size: 0.8rem; font-weight: 600; color: var(--navy);
-        border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px;
-        background: var(--grey-bg);
+      .detail-text h3 { font-size: 1.5rem; font-weight: 600; margin-bottom: 12px; }
+      .detail-text > p { color: var(--muted); font-size: 1.02rem; margin-bottom: 18px; }
+      .detail-list { list-style: none; margin: 0 0 20px; padding: 0; }
+      .detail-list li { display: flex; gap: 11px; align-items: flex-start; padding: 7px 0; font-size: 0.98rem; }
+      .detail-list li svg { flex: none; margin-top: 4px; }
+      .detail-link { font-weight: 600; font-size: 0.97rem; color: var(--navy); text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+      .detail-link:hover { color: var(--gold-dark); }
+      .detail-side {
+        background: var(--grey-bg); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 28px;
       }
+      .detail-side h4 { font-family: "Inter", sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); margin: 0 0 16px; }
+      .detail-side p { color: var(--muted); font-size: 0.95rem; margin-bottom: 14px; }
+      .detail-side p:last-child { margin-bottom: 0; }
+      .detail-side strong { color: var(--ink); }
+      .state-cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
+      .state-card {
+        background: var(--white); border: 1px solid var(--line); border-radius: 8px;
+        padding: 16px 18px;
+      }
+      .state-card h5 { font-family: "Inter", sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin: 0 0 4px; }
+      .state-card p { font-size: 0.92rem; color: var(--muted); margin: 0; }
 
-      /* Why us */
+      /* ---------- Why a US LLC ---------- */
+      .benefits-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+      .benefit {
+        background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px 26px 28px;
+      }
+      .benefit .benefit-icon {
+        width: 50px; height: 50px; border-radius: 50%;
+        border: 1.5px solid var(--gold); display: flex; align-items: center; justify-content: center;
+        margin-bottom: 18px;
+      }
+      .benefit h3 { font-family: "Inter", sans-serif; font-size: 1.06rem; font-weight: 600; margin-bottom: 8px; }
+      .benefit p { color: var(--muted); font-size: 0.95rem; }
+
+      /* ---------- Why us ---------- */
       .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
       .why-item {
         display: flex; gap: 18px; background: var(--white);
@@ -168,32 +214,49 @@
       .why-item h3 { font-family: "Inter", sans-serif; font-size: 1.05rem; font-weight: 600; margin-bottom: 6px; }
       .why-item p { color: var(--muted); font-size: 0.96rem; }
 
-      /* Process */
-      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: step; }
+      /* ---------- Process ---------- */
+      .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
       .step {
         border-top: 3px solid var(--gold); background: var(--grey-bg);
-        border-radius: 0 0 var(--radius) var(--radius); padding: 30px 28px 30px;
+        border-radius: 0 0 var(--radius) var(--radius); padding: 26px 22px 28px;
       }
       .step .num {
-        font-family: "Playfair Display", Georgia, serif; font-size: 2.6rem; font-weight: 600;
-        color: var(--navy); line-height: 1; margin-bottom: 16px;
+        font-family: "Playfair Display", Georgia, serif; font-size: 2.4rem; font-weight: 600;
+        color: var(--navy); line-height: 1; margin-bottom: 14px;
       }
-      .step h3 { font-family: "Inter", sans-serif; font-size: 1.08rem; font-weight: 600; margin-bottom: 8px; }
-      .step p { color: var(--muted); font-size: 0.97rem; }
+      .step h3 { font-family: "Inter", sans-serif; font-size: 1.02rem; font-weight: 600; margin-bottom: 8px; }
+      .step p { color: var(--muted); font-size: 0.93rem; }
+      .process-cta { text-align: center; margin-top: 44px; }
 
-      /* Contact */
-      .contact { background: var(--navy); color: #eef2f6; text-align: center; }
+      /* ---------- FAQ ---------- */
+      .faq-list { max-width: 780px; margin: 0 auto; }
+      .faq-list details {
+        background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+        margin-bottom: 14px; overflow: hidden;
+      }
+      .faq-list summary {
+        cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 18px;
+        padding: 22px 26px; font-weight: 600; font-size: 1.03rem; color: var(--navy);
+      }
+      .faq-list summary::-webkit-details-marker { display: none; }
+      .faq-list summary .faq-plus { flex: none; font-size: 1.4rem; font-weight: 400; color: var(--gold-dark); line-height: 1; }
+      .faq-list details[open ] summary .faq-plus { transform: rotate(45deg); }
+      .faq-list details p { padding: 0 26px 24px; color: var(--muted); font-size: 0.98rem; }
+      .faq-note { max-width: 780px; margin: 26px auto 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
+
+      /* ---------- Contact ---------- */
+      .contact { background: var(--navy); color: #f0f3ee; text-align: center; }
       .contact h2 { color: #ffffff; font-size: clamp(1.9rem, 3.6vw, 2.6rem); font-weight: 600; margin-bottom: 16px; }
-      .contact p.lead { color: #c9d4e0; font-size: 1.08rem; max-width: 36rem; margin: 0 auto 10px; }
+      .contact p.lead { color: #d3ddd6; font-size: 1.08rem; max-width: 36rem; margin: 0 auto 10px; }
       .contact .phone {
         display: inline-block; font-size: 1.35rem; font-weight: 600; color: var(--gold);
         text-decoration: none; padding: 10px 6px; min-height: 44px; margin-bottom: 22px; letter-spacing: 0.01em;
       }
       .contact .phone:hover { text-decoration: underline; text-underline-offset: 5px; }
-      .contact .city { color: #93a7bc; font-size: 0.95rem; margin-top: 20px; }
+      .contact .city { color: #9db3a8; font-size: 0.95rem; margin-top: 20px; }
 
-      /* Footer */
-      footer { background: var(--navy-deep); color: #aebdd0; }
+      /* ---------- Footer ---------- */
+      footer { background: var(--navy-deep); color: #b3c4b8; }
       .footer-inner {
         display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between;
         padding: 34px 0;
@@ -201,15 +264,20 @@
       .footer-brand { font-family: "Playfair Display", Georgia, serif; font-size: 1.2rem; font-weight: 700; color: #ffffff; }
       .footer-brand span { color: var(--gold); }
       .footer-meta { font-size: 0.92rem; }
-      .footer-draft { font-size: 0.85rem; color: #7e93ab; border-top: 1px solid rgba(255,255,255,0.12); padding: 16px 0 22px; text-align: center; }
+      .footer-disclaimer { font-size: 0.85rem; color: #8ba093; border-top: 1px solid rgba(255,255,255,0.12); padding: 16px 0; text-align: center; }
+      .footer-draft { font-size: 0.85rem; color: #8ba093; border-top: 1px solid rgba(255,255,255,0.12); padding: 16px 0 22px; text-align: center; }
 
       /* ---------- Responsive ---------- */
+      @media (max-width: 1000px) {
+        .steps { grid-template-columns: repeat(3, 1fr); }
+        .step:nth-child(4) { grid-column: 1 / span 1; }
+        .benefits-grid { grid-template-columns: 1fr 1fr; }
+      }
       @media (max-width: 900px) {
         .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 60px 0 64px; }
-        .services-grid { grid-template-columns: 1fr 1fr; }
-        .service-card, .service-card:nth-child(4), .service-card:nth-child(5) { grid-column: auto; }
-        .service-card:nth-child(5) { grid-column: 1 / -1; }
-        .steps { grid-template-columns: 1fr; }
+        .service-detail { grid-template-columns: 1fr; gap: 28px; padding: 36px 0; }
+        .service-detail:nth-child(even) .detail-text { order: 1; }
+        .service-detail:nth-child(even) .detail-side { order: 2; }
         section { padding: 64px 0; }
       }
       @media (max-width: 680px) {
@@ -223,8 +291,12 @@
         nav.main-nav a.nav-link { padding: 12px 8px; min-height: 44px; border-bottom: 1px solid var(--grey-bg); }
         .btn-header { margin: 10px 0 0; width: 100%; }
         .why-grid { grid-template-columns: 1fr; }
-        .services-grid { grid-template-columns: 1fr; }
+        .benefits-grid { grid-template-columns: 1fr; }
+        .steps { grid-template-columns: 1fr; }
         .hero-ctas .btn { width: 100%; }
+        .trust-item + .trust-item { border-left: none; }
+        .trust-strip-inner { flex-direction: column; }
+        .trust-item { justify-content: flex-start; padding: 12px 24px; }
         .footer-inner { flex-direction: column; text-align: center; justify-content: center; }
       }
     </style>
@@ -235,12 +307,14 @@
       <div class="wrap header-inner">
         <a class="wordmark" href="https://wa.me/923120361486" target="_blank" rel="noopener">Akram <span>LLC</span></a>
         <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f2a4a" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0d2b23" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
         <nav class="main-nav" id="mainNav" aria-label="Main navigation">
           <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#why-llc">Why a US LLC</a>
           <a class="nav-link" href="#why-us">Why Us</a>
           <a class="nav-link" href="#process">Process</a>
+          <a class="nav-link" href="#faq">FAQ</a>
           <a class="nav-link" href="#contact">Contact</a>
           <a class="btn btn-gold btn-header" href="https://wa.me/923120361486" target="_blank" rel="noopener">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
@@ -256,8 +330,8 @@
         <div class="wrap hero-inner">
           <div>
             <span class="draft-badge">First Draft</span>
-            <h1>Start Your US Business <em>the Right Way</em></h1>
-            <p class="hero-sub">Akram LLC helps entrepreneurs in Pakistan register a US LLC, get an EIN and set up a US bank account — every step handled online, from Larkana.</p>
+            <h1>Build Your US Business <em>From Pakistan</em></h1>
+            <p class="hero-sub">Akram LLC registers your US LLC, secures your EIN and sets up your US bank account and Amazon seller account — every step handled online, from Larkana to the United States.</p>
             <div class="hero-ctas">
               <a class="btn btn-gold" href="https://wa.me/923120361486" target="_blank" rel="noopener">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
@@ -265,84 +339,300 @@
               </a>
               <a class="btn btn-outline-light" href="#services">Our Services</a>
             </div>
+            <ul class="hero-trust">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Deal directly with the owner
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Everything handled online
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Formation to Amazon in one place
+              </li>
+            </ul>
           </div>
           <aside class="hero-panel" aria-label="What Akram LLC handles">
             <h2>Everything handled for you</h2>
             <p class="panel-note">From company formation to selling online — one point of contact throughout.</p>
             <ul>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <div><strong>US LLC Registration</strong><span>Wyoming, Texas and Florida</span></div>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <div><strong>EIN Application</strong><span>Your company's US tax ID</span></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>EIN Application</strong><span>Your company's US tax ID, with 147-C letter</span></div>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <div><strong>Tax Registration &amp; Compliance</strong><span>Stay in good standing, year after year</span></div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <div><strong>US Bank Account Setup</strong><span>Business banking for your LLC</span></div>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <div><strong>Amazon Seller Account</strong><span>Ready to sell on Amazon</span></div>
               </li>
             </ul>
+            <a class="panel-cta" href="https://wa.me/923120361486" target="_blank" rel="noopener">Start on WhatsApp &rarr;</a>
           </aside>
         </div>
       </div>
 
-      <!-- Services -->
+      <!-- Trust strip -->
+      <div class="trust-strip">
+        <div class="wrap trust-strip-inner">
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/></svg>
+            US LLC Formation
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>
+            EIN &amp; 147-C Letter
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5"/><path d="M4 9.5V20h16V9.5"/></svg>
+            US Business Banking
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
+            Amazon Seller Setup
+          </div>
+        </div>
+      </div>
+
+      <!-- Services in detail -->
       <section id="services">
         <div class="wrap">
           <div class="section-head">
             <hr class="gold-rule" />
             <p class="section-label">Services</p>
-            <h2>What We Do</h2>
-            <p>The complete setup for your US business — formation, tax registration, banking and your Amazon seller account.</p>
+            <h2>What We Do, In Detail</h2>
+            <p>The complete setup for your US business — formation, tax registration, banking and your Amazon seller account, all handled for you.</p>
           </div>
-          <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/><path d="M9 10h.01M15 10h.01M12 13h.01"/></svg>
+
+          <!-- 1. US LLC Registration -->
+          <article class="service-detail">
+            <div class="detail-text">
+              <div class="detail-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/><path d="M9 10h.01M15 10h.01M12 13h.01"/></svg>
               </div>
               <h3>US LLC Registration</h3>
-              <p>We register your Limited Liability Company in the United States and prepare your company documents.</p>
-              <div class="states"><span>Wyoming</span><span>Texas</span><span>Florida</span></div>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h4"/></svg>
+              <p>We register your Limited Liability Company in the United States and prepare your company documents — so your business exists as a proper US company, not just a name.</p>
+              <ul class="detail-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Articles of Organization filed with your chosen state
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Company documents prepared for your records
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Guidance on the registered agent your state requires
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Help choosing the right state for your business
+                </li>
+              </ul>
+              <a class="detail-link" href="https://wa.me/923120361486" target="_blank" rel="noopener">Ask about LLC registration &rarr;</a>
+            </div>
+            <aside class="detail-side">
+              <h4>Wyoming, Texas or Florida?</h4>
+              <div class="state-cards">
+                <div class="state-card">
+                  <h5>Wyoming</h5>
+                  <p>Often chosen for privacy and low ongoing costs. Known for strong owner privacy and simple annual filings.</p>
+                </div>
+                <div class="state-card">
+                  <h5>Texas</h5>
+                  <p>A large US market with no personal state income tax. A solid choice for sellers who want a Texas presence.</p>
+                </div>
+                <div class="state-card">
+                  <h5>Florida</h5>
+                  <p>Popular with e-commerce sellers. No personal state income tax and a straightforward annual report.</p>
+                </div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- 2. EIN -->
+          <article class="service-detail">
+            <div class="detail-text">
+              <div class="detail-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h4"/></svg>
               </div>
               <h3>EIN Application</h3>
-              <p>We apply for your Employer Identification Number — the US tax ID your company needs to operate and open accounts.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+              <p>We apply for your Employer Identification Number — the US tax ID your company needs to operate, open bank accounts and sell on Amazon.</p>
+              <ul class="detail-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  EIN application filed with the IRS on your behalf
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Your 147-C confirmation letter from the IRS
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  The tax ID banks and marketplaces ask for, ready to use
+                </li>
+              </ul>
+              <a class="detail-link" href="https://wa.me/923120361486" target="_blank" rel="noopener">Ask about the EIN &rarr;</a>
+            </div>
+            <aside class="detail-side">
+              <h4>What is the 147-C letter?</h4>
+              <p>The 147-C is the letter the IRS issues to confirm your EIN. Banks and platforms often ask to see it when you open an account or verify your business.</p>
+              <p><strong>We make sure you receive it</strong> with your EIN, so your documents are complete from the start.</p>
+            </aside>
+          </article>
+
+          <!-- 3. Tax registration & compliance -->
+          <article class="service-detail">
+            <div class="detail-text">
+              <div class="detail-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
               </div>
               <h3>Tax Registration &amp; Compliance</h3>
-              <p>Tax registration for your LLC, with ongoing compliance support so your company stays in good standing.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5"/><path d="M4 9.5V20h16V9.5"/><path d="M8 20v-6M12 20v-6M16 20v-6"/><path d="M2.5 20h19"/></svg>
+              <p>A company is not finished once it is registered. We handle the tax registration for your LLC and support you with ongoing compliance, so your company stays in good standing.</p>
+              <ul class="detail-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Tax registration for your LLC in your chosen state
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Guidance on sales tax registration where your business needs it
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Ongoing compliance support, year after year
+                </li>
+              </ul>
+              <a class="detail-link" href="https://wa.me/923120361486" target="_blank" rel="noopener">Ask about tax registration &rarr;</a>
+            </div>
+            <aside class="detail-side">
+              <h4>Stay in good standing</h4>
+              <p>US states require annual reports and filings to keep a company active. Missing them can cost you the company.</p>
+              <p><strong>We keep you covered</strong> — with reminders and support for the filings your LLC needs.</p>
+            </aside>
+          </article>
+
+          <!-- 4. US bank account -->
+          <article class="service-detail">
+            <div class="detail-text">
+              <div class="detail-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5"/><path d="M4 9.5V20h16V9.5"/><path d="M8 20v-6M12 20v-6M16 20v-6"/><path d="M2.5 20h19"/></svg>
               </div>
               <h3>US Bank Account Setup</h3>
-              <p>We help you open a US business bank account for your new LLC, so you can receive payments like a US company.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
+              <p>We help you open a US business bank account for your new LLC, so you can receive payments like a US company — from Amazon, from clients, from anywhere in the world.</p>
+              <ul class="detail-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Help preparing your bank account application
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Guidance on the documents your chosen bank asks for
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  An account that receives US payments in your company name
+                </li>
+              </ul>
+              <a class="detail-link" href="https://wa.me/923120361486" target="_blank" rel="noopener">Ask about the bank account &rarr;</a>
+            </div>
+            <aside class="detail-side">
+              <h4>What banks usually ask for</h4>
+              <p>Every bank has its own requirements. Most ask for your LLC documents, your EIN and a passport — and we guide you through exactly what your chosen bank needs.</p>
+              <p><strong>Nothing hidden.</strong> If a bank needs something extra, we tell you before you apply.</p>
+            </aside>
+          </article>
+
+          <!-- 5. Amazon -->
+          <article class="service-detail">
+            <div class="detail-text">
+              <div class="detail-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
               </div>
               <h3>Amazon Seller Account Setup</h3>
-              <p>We set up your Amazon seller account for your new LLC, so you can start selling to customers in the US market.</p>
-            </article>
+              <p>We set up your Amazon seller account under your new LLC, so you can start selling to customers in the US market with a proper American business behind you.</p>
+              <ul class="detail-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Seller account created in your LLC's name
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Guidance through Amazon's verification documents
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Your US bank account connected for payouts
+                </li>
+              </ul>
+              <a class="detail-link" href="https://wa.me/923120361486" target="_blank" rel="noopener">Ask about Amazon setup &rarr;</a>
+            </div>
+            <aside class="detail-side">
+              <h4>Why sell as a US company?</h4>
+              <p>Amazon trusts registered US businesses. With a US LLC, EIN and US bank account, your seller account is set up on a proper business footing — not as an individual from abroad.</p>
+              <p><strong>That is the whole point of the setup:</strong> your business, done properly from the start.</p>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <!-- Why a US LLC -->
+      <section id="why-llc" class="section-grey">
+        <div class="wrap">
+          <div class="section-head">
+            <hr class="gold-rule" />
+            <p class="section-label">Why a US LLC</p>
+            <h2>Why Entrepreneurs Choose a US LLC</h2>
+            <p>A US Limited Liability Company gives your business a proper American foundation — and opens doors that stay closed to a business without one.</p>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg>
+              </div>
+              <h3>Limited liability</h3>
+              <p>An LLC is a separate legal entity. Your company and your personal assets are kept apart.</p>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
+              </div>
+              <h3>The US market</h3>
+              <p>Sell to American customers, list on US marketplaces and work with US suppliers as a US company.</p>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <h3>Credibility</h3>
+              <p>Customers, banks and platforms trust a registered US company more than an unregistered business.</p>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              </div>
+              <h3>Payments made simple</h3>
+              <p>A US bank account in your company name lets you receive payments through US systems, without workarounds.</p>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- Why Us -->
-      <section id="why-us" class="section-grey">
+      <section id="why-us">
         <div class="wrap">
           <div class="section-head">
             <hr class="gold-rule" />
@@ -352,31 +642,45 @@
           </div>
           <div class="why-grid">
             <div class="why-item">
-              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9871f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
               <div>
                 <h3>Deal directly with the owner</h3>
                 <p>You speak with Muhammad Akram, CEO of Akram LLC, personally — no call centres and no middlemen.</p>
               </div>
             </div>
             <div class="why-item">
-              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9871f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
               <div>
                 <h3>Handled entirely online</h3>
                 <p>The whole process is managed online from Pakistan — you never need to travel to the United States.</p>
               </div>
             </div>
             <div class="why-item">
-              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9871f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
               <div>
                 <h3>Clear, step-by-step guidance</h3>
                 <p>We guide you through every stage, from forming your LLC to your bank account, in plain and simple terms.</p>
               </div>
             </div>
             <div class="why-item">
-              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9871f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
               <div>
                 <h3>Focused on Pakistani entrepreneurs</h3>
                 <p>Our work is centred on US LLCs for entrepreneurs in Pakistan — that focus is all we do, and we do it properly.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div>
+                <h3>Everything in one place</h3>
+                <p>Formation, EIN, tax registration, bank account and Amazon — one service, one point of contact, from start to finish.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a9853a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div>
+                <h3>Your documents, complete</h3>
+                <p>Company documents, EIN and your 147-C letter — everything you need, handed to you properly organised.</p>
               </div>
             </div>
           </div>
@@ -384,31 +688,90 @@
       </section>
 
       <!-- Process -->
-      <section id="process">
+      <section id="process" class="section-grey">
         <div class="wrap">
           <div class="section-head center">
             <hr class="gold-rule" />
             <p class="section-label">Process</p>
             <h2>How It Works</h2>
-            <p>Three simple steps between you and your US company.</p>
+            <p>Five clear steps between you and your US company — and you are guided through every one of them.</p>
           </div>
           <div class="steps">
             <div class="step">
               <div class="num">01</div>
-              <h3>Message us on WhatsApp</h3>
-              <p>Send us a message and tell us about your business and what you want to set up in the US.</p>
+              <h3>Talk to us</h3>
+              <p>Message us on WhatsApp and tell us about your business and what you want to set up in the US.</p>
             </div>
             <div class="step">
               <div class="num">02</div>
-              <h3>We prepare and file</h3>
-              <p>We prepare and file your US LLC, EIN and related registrations on your behalf.</p>
+              <h3>Choose state &amp; name</h3>
+              <p>We help you pick the right state — Wyoming, Texas or Florida — and settle on your company name.</p>
             </div>
             <div class="step">
               <div class="num">03</div>
-              <h3>Receive your documents</h3>
-              <p>You receive your company documents, and we help you with the bank account and Amazon setup.</p>
+              <h3>Filing</h3>
+              <p>We prepare and file your US LLC and hand you your company documents.</p>
+            </div>
+            <div class="step">
+              <div class="num">04</div>
+              <h3>EIN</h3>
+              <p>We apply for your EIN with the IRS and share your 147-C confirmation letter.</p>
+            </div>
+            <div class="step">
+              <div class="num">05</div>
+              <h3>Bank &amp; Amazon</h3>
+              <p>We help you with the US bank account and your Amazon seller account setup.</p>
             </div>
           </div>
+          <div class="process-cta">
+            <a class="btn btn-gold" href="https://wa.me/923120361486" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+              Start Step 1 on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq">
+        <div class="wrap">
+          <div class="section-head center">
+            <hr class="gold-rule" />
+            <p class="section-label">FAQ</p>
+            <h2>Common Questions</h2>
+            <p>The answers most entrepreneurs ask before they start. Anything else — just message us.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Do I need to travel to the United States? <span class="faq-plus">+</span></summary>
+              <p>No. The whole process is handled online from Pakistan. You never need to travel to the US to register your LLC, get your EIN or set up your accounts.</p>
+            </details>
+            <details>
+              <summary>What is an LLC? <span class="faq-plus">+</span></summary>
+              <p>An LLC — a Limited Liability Company — is a US business structure that exists as a separate legal entity from its owners. That separation is what protects your personal assets from your company's obligations.</p>
+            </details>
+            <details>
+              <summary>What is an EIN, and why do I need one? <span class="faq-plus">+</span></summary>
+              <p>An EIN is the Employer Identification Number the IRS issues to your company — its US tax ID. You need it to open a US business bank account, register for taxes and set up accounts on platforms like Amazon.</p>
+            </details>
+            <details>
+              <summary>What is the 147-C letter? <span class="faq-plus">+</span></summary>
+              <p>The 147-C is the letter the IRS issues to confirm your EIN. Banks and platforms often ask to see it when they verify your business, so we make sure you receive it with your EIN.</p>
+            </details>
+            <details>
+              <summary>Which state should I choose — Wyoming, Texas or Florida? <span class="faq-plus">+</span></summary>
+              <p>It depends on your business. Wyoming is often chosen for privacy and low ongoing costs, Texas for its large market, and Florida is popular with e-commerce sellers. We explain the differences and help you decide.</p>
+            </details>
+            <details>
+              <summary>Can I open a US bank account from Pakistan? <span class="faq-plus">+</span></summary>
+              <p>We help you apply for a US business bank account for your LLC. Every bank has its own requirements — usually your LLC documents, your EIN and a passport — and we guide you through exactly what your chosen bank asks for.</p>
+            </details>
+            <details>
+              <summary>What do I need to get started? <span class="faq-plus">+</span></summary>
+              <p>Just a message on WhatsApp. Tell us about your business, and we will tell you exactly which documents and details are needed — usually your passport, a few company name ideas and basic details about what you plan to sell or do.</p>
+            </details>
+          </div>
+          <p class="faq-note">Still unsure about something? Message us on WhatsApp — asking costs nothing.</p>
         </div>
       </section>
 
@@ -433,6 +796,7 @@
           <div class="footer-brand">Akram <span>LLC</span></div>
           <div class="footer-meta">Akram LLC — Larkana, Pakistan</div>
         </div>
+        <div class="footer-disclaimer">General information only — this page is not legal or tax advice.</div>
         <div class="footer-draft">First Draft — prepared for review</div>
       </div>
     </footer>

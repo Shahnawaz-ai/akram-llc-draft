@@ -84,7 +84,7 @@
       .hero { background: var(--navy); color: #f0f3ee; }
       .hero-inner {
         display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px;
-        padding: 88px 0 92px; align-items: center;
+        padding: 88px 24px 92px; align-items: center;
       }
       .draft-badge {
         display: inline-flex; align-items: center; gap: 8px;
@@ -274,7 +274,7 @@
         .benefits-grid { grid-template-columns: 1fr 1fr; }
       }
       @media (max-width: 900px) {
-        .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 60px 0 64px; }
+        .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 60px 24px 64px; }
         .service-detail { grid-template-columns: 1fr; gap: 28px; padding: 36px 0; }
         .service-detail:nth-child(even) .detail-text { order: 1; }
         .service-detail:nth-child(even) .detail-side { order: 2; }
@@ -282,6 +282,8 @@
       }
       @media (max-width: 680px) {
         .menu-toggle { display: inline-flex; }
+        .hero h1 { font-size: 2rem; }
+        .hero-inner { padding: 52px 24px 56px; }
         nav.main-nav {
           display: none; position: absolute; top: 100%; left: 0; right: 0;
           background: var(--white); border-bottom: 1px solid var(--line);
